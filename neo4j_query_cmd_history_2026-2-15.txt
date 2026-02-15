@@ -1,0 +1,195 @@
+//CRIANDO RELACIONAMENTOS
+//ator atuou no filme
+MATCH (a:Actor {nome:"Leonardo DiCaprio"}), (m:Movie {nome:"Inception"})
+CREATE (a)-[:ACTED_IN]->(m);
+
+MATCH (a:Actor {nome:"Christian Bale"}), (m:Movie {nome:"The Dark Knight"})
+CREATE (a)-[:ACTED_IN]->(m);
+
+MATCH (a:Actor {nome:"Kate Winslet"}), (m:Movie {nome:"Titanic"})
+CREATE (a)-[:ACTED_IN]->(m);
+
+MATCH (a:Actor {nome:"Robert Downey Jr."}), (m:Movie {nome:"Avengers: Endgame"})
+CREATE (a)-[:ACTED_IN]->(m);
+
+MATCH (a:Actor {nome:"Matthew McConaughey"}), (m:Movie {nome:"Interstellar"})
+CREATE (a)-[:ACTED_IN]->(m);
+
+MATCH (a:Actor {nome:"Keanu Reeves"}), (m:Movie {nome:"The Matrix"})
+CREATE (a)-[:ACTED_IN]->(m);
+
+MATCH (a:Actor {nome:"Emma Stone"}), (m:Movie {nome:"La La Land"})
+CREATE (a)-[:ACTED_IN]->(m);
+
+MATCH (a:Actor {nome:"Song Kang-ho"}), (m:Movie {nome:"Parasite"})
+CREATE (a)-[:ACTED_IN]->(m);
+
+MATCH (a:Actor {nome:"Joaquin Phoenix"}), (m:Movie {nome:"Joker"})
+CREATE (a)-[:ACTED_IN]->(m);
+
+MATCH (a:Actor {nome:"Tom Hanks"}), (m:Movie {nome:"Forrest Gump"})
+CREATE (a)-[:ACTED_IN]->(m);
+
+
+//filme no genero
+MATCH (m:Movie {nome:"Inception"}), (g:Genre {nome:"Ficção Cientifica"})
+CREATE (m)-[:IN_GENRE]->(g);
+
+MATCH (m:Movie {nome:"The Dark Knight"}), (g:Genre {nome:"Acao"})
+CREATE (m)-[:IN_GENRE]->(g);
+
+MATCH (m:Movie {nome:"Titanic"}), (g:Genre {nome:"Romance"})
+CREATE (m)-[:IN_GENRE]->(g);
+
+MATCH (m:Movie {nome:"Avengers: Endgame"}), (g:Genre {nome:"Superheroi"})
+CREATE (m)-[:IN_GENRE]->(g);
+
+MATCH (m:Movie {nome:"Interstellar"}), (g:Genre {nome:"Ficção Cientifica"})
+CREATE (m)-[:IN_GENRE]->(g);
+
+MATCH (m:Movie {nome:"The Matrix"}), (g:Genre {nome:"Acao"})
+CREATE (m)-[:IN_GENRE]->(g);
+
+MATCH (m:Movie {nome:"La La Land"}), (g:Genre {nome:"Musical"})
+CREATE (m)-[:IN_GENRE]->(g);
+
+MATCH (m:Movie {nome:"Parasite"}), (g:Genre {nome:"Drama"})
+CREATE (m)-[:IN_GENRE]->(g);
+
+MATCH (m:Movie {nome:"Joker"}), (g:Genre {nome:"Drama"})
+CREATE (m)-[:IN_GENRE]->(g);
+
+MATCH (m:Movie {nome:"Forrest Gump"}), (g:Genre {nome:"Drama"})
+CREATE (m)-[:IN_GENRE]->(g);
+
+// criando atores
+MERGE(a1:Actor {nome: "Leonardo DiCaprio"})
+MERGE(a2:Actor {nome: "Christian Bale"})
+MERGE(a3:Actor {nome: "Kate Winslet"})
+MERGE(a4:Actor {nome: "Robert Downey Jr."})
+MERGE(a5:Actor {nome: "Matthew McConaughey"})
+MERGE(a6:Actor {nome: "Keanu Reeves"})
+MERGE(a7:Actor {nome: "Emma Stone"})
+MERGE(a8:Actor {nome:"Song Kang-ho"})
+MERGE(a9:Actor {nome:"Joaquin Phoenix"})
+MERGE(a10:Actor {nome: "Tom Hanks"})
+
+//criando filmes
+MERGE(m1:Movie {nome:"Inception"})
+MERGE(m2:Movie {nome: "The Dark Knight"})
+MERGE(m3:Movie {nome: "Titanic"})
+MERGE(m4:Movie {nome: "Avengers: Endgame"})
+MERGE(m5:Movie {nome: "Interstellar"})
+MERGE(m6:Movie {nome:"The Matrix"})
+MERGE(m7:Movie {nome:"La La Land"})
+MERGE(m8:Movie {nome:"Parasite"})
+MERGE(m9:Movie {nome:"Joker"})
+MERGE(m10:Movie {nome:"Forest Gump"})
+
+//criando gêneros dos filmes
+MERGE(g1:Genre {nome:"Ficção Cientifica"})
+MERGE(g2:Genre {nome:"Acao"})
+MERGE(g3:Genre {nome:"Romance"})
+MERGE(g4:Genre {nome:"Superheroi"})
+MERGE(g5:Genre {nome:"Musical"})
+MERGE(g6:Genre {nome:"Drama"});
+
+// criando atores
+MERGE(a1:Actor {nome: "Leonardo DiCaprio"})
+MERGE(a2:Actor {nome: "Christian Bale"})
+MERGE(a3:Actor {nome: "Kate Winslet"})
+MERGE(a4:Actor {nome: "Robert Downey Jr."})
+MERGE(a5:Actor {nome: "Matthew McConaughey"})
+MERGE(a6:Actor {nome: "Keanu Reeves"})
+MERGE(a7:Actor {nome: "Emma Stone"})
+MERGE(a8:Actor {nome:"Song Kang-ho"})
+MERGE(a9:Actor {nome:"Joaquin Phoenix"})
+MERGE(a10:Actor {nome: "Tom Hanks"})
+
+//criando filmes
+MERGE(m1:Movie {nome:"Inception"})
+MERGE(m2:Movie {nome: "The Dark Knight"})
+MERGE(m3:Movie {nome: "Titanic"})
+MERGE(m4:Movie {nome: "Avengers: Endgame"})
+MERGE(m5:Movie {nome: "Interstellar"})
+MERGE(m6:Movie {nome:"The Matrix"})
+MERGE(m7:Movie {nome:"La La Land"})
+MERGE(m8:Movie {nome:"Parasite"})
+MERGE(m9:Movie {nome:"Joker"})
+MERGE(m10:Movie {nome:"Forest Gump"})
+
+//criando gêneros dos filmes
+MERGE(g1:Genre {nome:"Ficção Cientifica"})
+MERGE(g2:Genre {nome:"Acao"})
+MERGE(g3:Genre {nome:"Romance"})
+MERGE(g4:Genre {nome:"Superheroi"})
+MERGE(g5:Genre {nome:"Musical"})
+MERGE(g6:Genre {nome:"Drama"});
+
+// criando atores
+CREATE(a1:Actor {nome: "Leonardo DiCaprio"})
+CREATE(a2:Actor {nome: "Christian Bale"})
+CREATE(a3:Actor {nome: "Kate Winslet"})
+CREATE(a4:Actor {nome: "Robert Downey Jr."})
+CREATE(a5:Actor {nome: "Matthew McConaughey"})
+CREATE(a6:Actor {nome: "Keanu Reeves"})
+CREATE(a7:Actor {nome: "Emma Stone"})
+CREATE(a8:Actor {nome:"Song Kang-ho"})
+CREATE(a9:Actor {nome:"Joaquin Phoenix"})
+CREATE(a10:Actor {nome: "Tom Hanks"})
+
+//criando filmes
+CREATE(m1:Movie {nome:"Inception"})
+CREATE(m2:Movie {nome: "The Dark Knight"})
+CREATE(m3:Movie {nome: "Titanic"})
+CREATE(m4:Movie {nome: "Avengers: Endgame"})
+CREATE(m5:Movie {nome: "Interstellar"})
+CREATE(m6:Movie {nome:"The Matrix"})
+CREATE(m7:Movie {nome:"La La Land"})
+CREATE(m8:Movie {nome:"Parasite"})
+CREATE(m9:Movie {nome:"Joker"})
+CREATE(m10:Movie {nome:"Forest Gump"})
+
+//criando gêneros dos filmes
+CREATE(g1:Genre {nome:"Ficção Cientifica"})
+CREATE(g2:Genre {nome:"Acao"})
+CREATE(g3:Genre {nome:"Romance"})
+CREATE(g4:Genre {nome:"Superheroi"})
+CREATE(g5:Genre {nome:"Musical"})
+CREATE(g6:Genre {nome:"Drama"});
+
+// criando atores
+CREATE(a1:Actor {nome: "Leonardo DiCaprio"})
+CREATE(a2:Actor {nome: "Christian Bale"})
+CREATE(a3:Actor {nome: "Kate Winslet"})
+CREATE(a4:Actor {nome: "Robert Downey Jr."})
+CREATE(a5:Actor {nome: "Matthew McConaughey"})
+CREATE(a6:Actor {nome: "Keanu Reeves"})
+CREATE(a7:Actor {nome: "Emma Stone"})
+CREATE(a8:Actor {nome:"Song Kang-ho"})
+CREATE(a9:Actor {nome:"Joaquin Phoenix"})
+CREATE(a10:Actor {nome: "Tom Hanks"})
+
+//criando filmes
+CREATE(m1:Movie {nome:"Inception"})
+CREATE(m2 {nome: "The Dark Knight"})
+CREATE(m3:Movie {nome: "Titanic"})
+CREATE(m4:Movie {nome: "Avengers: Endgame"})
+CREATE(m5:Movie {nome: "Interstellar"})
+CREATE(m6:Movie {nome:"The Matrix"})
+CREATE(m7:Movie {nome:"La La Land"})
+CREATE(m8:Movie {nome:"Parasite"})
+CREATE(m9:Movie {nome:"Joker"})
+CREATE(m10:Movie {nome:"Forest Gump"})
+
+//criando gêneros dos filmes
+CREATE(g1:Genre {nome:"Ficção Cientifica"})
+CREATE(g2:Genre {nome:"Acao"})
+CREATE(g3:Genre {nome:"Romance"})
+CREATE(g4:Genre {nome:"Superheroi"})
+CREATE(g5:Genre {nome:"Musical"})
+CREATE(g6:Genre {nome:"Drama"});
+
+:connect
+
+:welcome
